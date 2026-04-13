@@ -7,5 +7,11 @@ Ik heb gekozen voor [Anders B.V.](https://anderslogistics.nl), deze website heb 
 <img width="1180" height="664" alt="image" src="https://github.com/user-attachments/assets/0dc6d306-ca9b-498f-8440-bb38bb785b5e" />
 
 ### Problems
+**Verzoeken voor renderblokkering**
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/96375bb4-640b-46a9-8adf-7d81c6f005ca" />
+
+
+
 
 ### Passed audits
