@@ -40,6 +40,22 @@ Ik heb gekozen voor [Anders B.V.](https://anderslogistics.nl), deze website heb 
 
 <img width="712" height="623" alt="image" src="https://github.com/user-attachments/assets/f0ad59b7-d890-41e9-9d42-0e7b3629bc17" />
 
+**Beperk niet-gebruikte css**
+
+<img width="725" height="480" alt="image" src="https://github.com/user-attachments/assets/05c2e2ca-1ac0-4ccf-a6be-89d0f425e4b4" />
+
+**Verklein de css**
+
+<img width="711" height="372" alt="image" src="https://github.com/user-attachments/assets/cb51f2ed-5fe5-4d0a-b803-35a73c041acd" />
+
+**Beperk niet-gebruikt JavaScript**
+<img width="710" height="604" alt="image" src="https://github.com/user-attachments/assets/f9b75f59-bd5a-4e20-b8a6-571ca53b2633" />
+
+**Primaire threadbewerkingen minimaliseren**
+
+<img width="711" height="479" alt="image" src="https://github.com/user-attachments/assets/7edff9b0-0aac-4f59-b783-7d7598323b62" />
+
+
 
 
 
