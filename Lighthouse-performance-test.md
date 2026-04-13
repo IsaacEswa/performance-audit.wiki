@@ -27,7 +27,6 @@ Ik heb gekozen voor [Anders B.V.](https://anderslogistics.nl), deze website heb 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/02a4831f-063c-4c38-9299-5c8aabb81ecd" />
 
-
 **Efficiënte levensduur voor het cachegeheugen gebruiken**
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/6d250372-54df-4bee-b898-bb633dc11ebc" />
@@ -49,6 +48,7 @@ Ik heb gekozen voor [Anders B.V.](https://anderslogistics.nl), deze website heb 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/cb51f2ed-5fe5-4d0a-b803-35a73c041acd" />
 
 **Beperk niet-gebruikt JavaScript**
+
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/f9b75f59-bd5a-4e20-b8a6-571ca53b2633" />
 
 **Primaire threadbewerkingen minimaliseren**
@@ -63,13 +63,19 @@ Ik heb gekozen voor [Anders B.V.](https://anderslogistics.nl), deze website heb 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/37267c69-e12e-4437-9632-6ffc7722965b" />
 
-
-
-
-
-
-
-
-
-
 ### Passed audits
+* Oorzaken van indelingsverschuivingen
+* Vertraging van documentverzoek
+* DOM-grootte optimaliseren
+* Gedupliceerd JavaScript
+* Gedwongen dynamische aanpassing
+* INP-uitsplitsing
+* Verouderde JavaScript-code
+* Moderne HTTP
+* Kijkvenster optimaliseren voor mobiel
+* Verklein JavaScript
+* Vermijdt enorme netwerkpayloads
+* Markeringen en metingen voor gebruikerstiming
+* JavaScript-uitvoeringstijd
+* Afbeeldingselementen hebben expliciete width en height
+* Pagina heeft herstel van Back-Forward Cache niet voorkomen
