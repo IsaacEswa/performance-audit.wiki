@@ -28,6 +28,21 @@ Ik heb gekozen voor [Anders B.V.](https://anderslogistics.nl), deze website heb 
 <img width="702" height="598" alt="image" src="https://github.com/user-attachments/assets/02a4831f-063c-4c38-9299-5c8aabb81ecd" />
 
 
+**Efficiënte levensduur voor het cachegeheugen gebruiken**
+
+<img width="709" height="277" alt="image" src="https://github.com/user-attachments/assets/6d250372-54df-4bee-b898-bb633dc11ebc" />
+
+**LCP-uitsplitsing**
+
+<img width="712" height="440" alt="image" src="https://github.com/user-attachments/assets/de182ac6-fab7-465b-b8c4-baeb1c7bf401" />
+
+**Derden**
+
+<img width="712" height="623" alt="image" src="https://github.com/user-attachments/assets/f0ad59b7-d890-41e9-9d42-0e7b3629bc17" />
+
+
+
+
 
 
 
