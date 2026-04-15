@@ -60,8 +60,12 @@ Veel kwam overeen, het enige waar echt in verschil in zit is:
 
 # PageSpeed Insights
 ## Mobiel
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d6069e30-bba8-4295-8a80-452adcb4e036" />
+
 ### Verschillen Lighthouse test en PageSpeed Insights
 
 ## Desktop
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8f83701f-bbd9-4d9b-bddf-f4269600d3d9" />
+
 ### Verschillen Lighthouse test en PageSpeed Insights
 
