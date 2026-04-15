@@ -43,3 +43,11 @@ Anders BV is een transportbedrijf voor het ophalen en transporteren van uw grond
 * JavaScript-uitvoeringstijd
 * Afbeeldingselementen hebben expliciete width en height
 * Pagina heeft herstel van Back-Forward Cache niet voorkomen
+
+## Desktop
+<img width="872" height="612" alt="image" src="https://github.com/user-attachments/assets/bab2f5dc-73fb-445c-a8e6-773cd1adade7" />
+
+### Diagnostische gegevens
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/921a1e5c-6152-43ca-801c-2a9addc8bf33" />
+
+Deze krijg ik ook op mobiel
