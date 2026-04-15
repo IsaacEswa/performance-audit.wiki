@@ -74,4 +74,10 @@ De statistieken zijn allemaal in het rood
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/8f83701f-bbd9-4d9b-bddf-f4269600d3d9" />
 
 ### Verschillen Lighthouse test en PageSpeed Insights
+Bij de Lighthouse test kreeg ik een score van 99 en bij PageSpeed een score van 92.
+- Largest Contentful Paint is 1,1s langer en dus oranje bij PageSpeed
+- Beperk niet-gebruikt JavaScript is minder (omdat een extensie van mij niet mee wordt gerekend)
+- Verklein de css was rood bij Lighthouse en is oranje bij PageSpeed
+- Niet-samengestelde animaties vermijden is van 23 naar 4 gegaan
+
 
