@@ -1,6 +1,6 @@
 Ik heb een Lighthouse performance test gedaan om een oppervlakkig inzicht te krijgen van de performance
 
-## Gekozen website
+# Gekozen website
 Ik heb gekozen voor [Anders B.V.](https://anderslogistics.nl), deze website heb ik zelf gemaakt met WordPress en Elementor. Ik was benieuwd wat de score zou zijn van mijn eigengemaakte website, wat er wel goed gaat en wat niet.
 
 Anders BV is een transportbedrijf voor het ophalen en transporteren van uw grondstoffen in de wegenbouw.
@@ -57,3 +57,11 @@ Veel kwam overeen, het enige waar echt in verschil in zit is:
 
 > Desktop: 2 lange taken gevonden
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e271c78f-8611-419a-8016-b895febd2a77" />
+
+# PageSpeed Insights
+## Mobiel
+### Verschillen Lighthouse test en PageSpeed Insights
+
+## Desktop
+### Verschillen Lighthouse test en PageSpeed Insights
+
