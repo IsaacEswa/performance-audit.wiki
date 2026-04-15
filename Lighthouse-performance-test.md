@@ -63,15 +63,15 @@ Veel kwam overeen, het enige waar echt in verschil in zit is:
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/d6069e30-bba8-4295-8a80-452adcb4e036" />
 
 ### Verschillen Lighthouse test en PageSpeed Insights
-
-
-## Desktop
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/8f83701f-bbd9-4d9b-bddf-f4269600d3d9" />
-
-### Verschillen Lighthouse test en PageSpeed Insights
 Bij de Lighthouse test kreeg ik een score van 96 en bij PageSpeed een score van 62.
 De statistieken zijn allemaal in het rood
 - Beperk niet-gebruikt JavaScript is in het rood
 - Verklein de css is in het rood
 - Niet-samengestelde animaties vermijden is van 23 naar 4 gegaan
 - Lange taken in de primaire thread vermijden staat wel bij Lighthouse en niet bij PageSpeed Insights
+
+## Desktop
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8f83701f-bbd9-4d9b-bddf-f4269600d3d9" />
+
+### Verschillen Lighthouse test en PageSpeed Insights
+
