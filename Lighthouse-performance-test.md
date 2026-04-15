@@ -19,10 +19,13 @@ Anders BV is een transportbedrijf voor het ophalen en transporteren van uw grond
 > Er wordt JavaScript geladen dat niet gebruikt wordt op deze pagina. [Docs](https://developer.chrome.com/docs/lighthouse/performance/unminified-javascript?hl=nl)
 
 4. Primaire threadbewerkingen minimaliseren
-De main thread / hoofddraadwerk is de "hoofdrekenkracht" van de browser. Als daar te veel tegelijk gebeurt, wordt je site langzaam en haperend. [Docs](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown?hl=nl)
+> De main thread / hoofddraadwerk is de "hoofdrekenkracht" van de browser. Als daar te veel tegelijk gebeurt, wordt je site langzaam en haperend. [Docs](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown?hl=nl)
 
 5. Niet-samengestelde animaties vermijden
+> Sommige animaties zijn zwaar voor de browser. [Docs](https://developer.chrome.com/docs/lighthouse/performance/non-composited-animations?hl=nl)
+
 6. Lange taken in de primaire thread vermijden
+> De browser is te lang bezig met 1 taak (bijv. zware JavaScript). [Docs](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown?hl=nl)
 
 ### Passed audits
 * Oorzaken van indelingsverschuivingen
