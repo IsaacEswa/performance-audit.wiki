@@ -10,9 +10,17 @@ Anders BV is een transportbedrijf voor het ophalen en transporteren van uw grond
 
 ### Diagnostische gegevens
 1. Beperk niet-gebruikte css
+> Er wordt meer CSS geladen dan nodig is. De website downloadt styles die niet op deze pagina worden gebruikt. [Docs](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules?utm_source=lighthouse&utm_medium=devtools&hl=nl)
+
 2. Verklein de css
+> CSS files zijn groter dan nodig omdat er nog witruimte, comments en onnodige code in staan. [Docs](https://developer.chrome.com/docs/lighthouse/performance/unminified-css?hl=nl)
+
 3. Beperk niet-gebruikt JavaScript
+> Er wordt JavaScript geladen dat niet gebruikt wordt op deze pagina. [Docs](https://developer.chrome.com/docs/lighthouse/performance/unminified-javascript?hl=nl)
+
 4. Primaire threadbewerkingen minimaliseren
+De main thread / hoofddraadwerk is de "hoofdrekenkracht" van de browser. Als daar te veel tegelijk gebeurt, wordt je site langzaam en haperend. [Docs](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown?hl=nl)
+
 5. Niet-samengestelde animaties vermijden
 6. Lange taken in de primaire thread vermijden
 
