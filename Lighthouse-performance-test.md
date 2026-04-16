@@ -80,4 +80,8 @@ Bij de Lighthouse test kreeg ik een score van 99 en bij PageSpeed een score van 
 - Verklein de css was rood bij Lighthouse en is oranje bij PageSpeed
 - Niet-samengestelde animaties vermijden is van 23 naar 4 gegaan
 
+# WebPageTest
+## Waterfall
+<img width="1100" alt="export_04162026190446" src="https://github.com/user-attachments/assets/ca023f1b-30ba-4904-a76c-5ba954f3c87d" />
+
 
