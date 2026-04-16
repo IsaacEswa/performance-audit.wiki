@@ -87,4 +87,10 @@ Bij de Lighthouse test kreeg ik een score van 99 en bij PageSpeed een score van 
 ## Waterfall
 <img width="1100" alt="export_04162026190446" src="https://github.com/user-attachments/assets/ca023f1b-30ba-4904-a76c-5ba954f3c87d" />
 
+### Bevindingen
+- Google Fonts ophalen gaat weer via DNS
+<img height="30" alt="image" src="https://github.com/user-attachments/assets/3c329498-ea77-482a-9db9-2a6ff00ced6d" />
+
+- Er wordt best wat CSS en JS geladen, voornamelijk uit het Thema en Plug-ins
+- Paar afbeeldingen en een SVG doen er ca. 1400 - 2000 ms over om te laden
 
