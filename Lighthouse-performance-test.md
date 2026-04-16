@@ -91,10 +91,13 @@ Bij de Lighthouse test kreeg ik een score van 99 en bij PageSpeed een score van 
 - Google Fonts ophalen gaat weer via DNS
 <img height="30" alt="image" src="https://github.com/user-attachments/assets/3c329498-ea77-482a-9db9-2a6ff00ced6d" />
 
--Google Maps ophalen gaat weer via DNS
+- Google Maps ophalen gaat weer via DNS
 <img height="30" alt="image" src="https://github.com/user-attachments/assets/24babbb7-effa-471f-b39a-9c2e838f03ab" />
 
-
 - Er wordt best wat CSS en JS geladen, voornamelijk uit het Thema en Plug-ins
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/68d0baf7-b2d2-421b-a0e6-2cf26eb9ec41" />
+
 - Paar afbeeldingen en een SVG doen er ca. 1400 - 2000 ms over om te laden
+<img height="150" alt="image" src="https://github.com/user-attachments/assets/9d84b44f-1f33-4fe1-ab38-1a76431978ac" />
+
 
